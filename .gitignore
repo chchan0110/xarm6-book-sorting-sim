@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+# Made at run time from the files in demo_textures/downloaded and by the scene code
+xarm_book/demo_textures/*.png
+xarm_book/demo_textures/*.partial
+# Not public domain; add it locally if you have it
+xarm_book/demo_textures/downloaded/science_of_science.*
+
+# Large outputs: datasets, videos, recorded frames, previews
+xarm_book/datasets/**/*.hdf5
+xarm_book/videos/
+xarm_book/demo_preview/
+xarm_book/media_frames/
+logs/
